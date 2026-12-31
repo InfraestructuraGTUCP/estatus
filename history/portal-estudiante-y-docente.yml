@@ -1,7 +1,7 @@
 url: $PORTAL
-status: down
-code: 503
-responseTime: 320
-lastUpdated: 2026-12-31T18:14:12.860Z
+status: up
+code: 200
+responseTime: 1236
+lastUpdated: 2026-12-31T23:43:40.360Z
 startTime: 2022-04-29T16:49:50.000Z
 generator: Upptime <https://github.com/upptime/upptime>
